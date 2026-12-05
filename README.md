@@ -5,3 +5,8 @@ A placeholder repository. It contains only a one-line text file, `Proof`, whose 
 There is no web app: GitHub Pages shows only this README (<https://caitlynrandels-del.github.io/Meta-Thesis/>).
 
 Speculative; no claims are made here, clinical or otherwise.
+
+## Copyright / License
+Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
+
+Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
